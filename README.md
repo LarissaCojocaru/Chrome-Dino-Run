@@ -53,8 +53,8 @@ Chrome Dino/
 Prerequisites: JDK 8 or newer.
 
 ```bash
-git clone https://github.com/LarissaCojocaru/Chrome-Dino-Run.git
-cd "Chrome-Dino-Run/Chrome Dino"
+git clone https://github.com/LarissaCojocaru/chrome-dino-java.git
+cd "chrome-dino-java/Chrome Dino"
 javac -d bin src/*.java
 cp -r img bin/
 java -cp bin App
